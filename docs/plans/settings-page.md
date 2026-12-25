@@ -6,6 +6,7 @@ This plan puts every setting and its source on one page.
 ## Design
 
 One module reads the settings, the page lists them, and the guide shows the page.
+The review asked for a link from each setting to the file it comes from.
 
 ```crewmill-tasks
 version: 1
