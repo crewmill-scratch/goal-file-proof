@@ -1,0 +1,20 @@
+# The factory's settings for this repository.
+version: 1
+preset: solo
+product:
+  repo: crewmill-scratch/goal-file-proof
+  base: main
+  queueChecks:
+    - CI result
+landing:
+  queue:
+    engine: none
+builderSeats:
+  - role: backend
+    slots: 1
+  - role: frontend
+    slots: 1
+review:
+  policy:
+    default:
+      - g5
